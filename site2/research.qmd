@@ -1,0 +1,140 @@
+---
+pagetitle: Research
+body-classes: research
+bibliography: research.bib
+suppress-bibliography: true
+link-citations: false
+---
+
+::: {.intro}
+I'm interested in applied [Bayesian statistics and workflow](https://avehtari.github.io/Bayesian-Workflow/).
+I like modelling complex data sources and collaborating with domain experts to inform practical decisions.
+Developing software and reproducible pipelines is also an important part of my work.
+
+Most recently, at [Active Site](https://activesite.org/), I'm working on the design and analysis of randomised controlled trials.
+:::
+
+<header class="project-heading">
+<h2>Projects</h2>
+<p class="subtitle">[Google Scholar](https://scholar.google.com/citations?user=mMsdhxQAAAAJ&hl=en)</p>
+</header>
+
+<details id="ai">
+<summary>
+<span>AI capability evaluation</span>
+<small>Randomised trials of LLM assistance for biological tasks.</small>
+</summary>
+
+:::: {.research-note}
+
+In 2025 [Active Site](https://activesite.org/) ran the largest in-person randomised controlled trial of LLM assistance for novices in the lab [[@hong2026measuring]](https://arxiv.org/abs/2602.16703).
+I worked on the post-hoc analysis of the trial data, and have been collaborating with the team since then.
+
+::::
+
+</details>
+
+<details id="surveillance">
+<summary>
+<span>Infectious disease surveillance</span>
+<small>Local estimates of the effective reproduction number in the US.</small>
+</summary>
+
+:::: {.research-note}
+
+I worked with the CDC’s [Center for Forecasting and Outbreak Analytics](https://www.cdc.gov/forecast-outbreak-analytics/) to extend estimation of the effective reproduction number from states to individual US counties.
+To do this, we used hierarchical generalised additive models to share information across counties.
+The CDC now runs this model daily, and publishes [local estimates for COVID-19, influenza and RSV](https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html) weekly.
+
+Before that, I led development of [`epidist`](https://github.com/epinowcast/epidist), an R package for estimating epidemiological delay distributions.
+It’s been used at the CDC, UKHSA and RKI.
+
+::: {.resources}
+[Behind the model: HGAM](https://www.cdc.gov/cfa-behind-the-model/php/data-research/rt-estimates/index.html)
+[How I test Bayesian software](posts/2024-09-15-bayesian-tests/index.qmd)
+:::
+
+::::
+
+</details>
+
+<details id="air">
+<summary>
+<span>Indoor air quality</span>
+<small>Individual-based modelling of respiratory infections in buildings.</small>
+</summary>
+
+:::: {.research-note}
+
+As part of a project for [Blueprint Biosecurity](https://blueprintbiosecurity.org/), I worked with collaborators at [PETAL](https://whittakerlab.com/) to develop [`helios`](https://github.com/petal-code/helios), an individual-based model of respiratory disease transmission.
+This work was originally motivated by far UVC.
+We used the model to investigate the population-level impacts of indoor air quality interventions more broadly [[@howes2026measuring]](https://doi.org/10.64898/2026.06.06.26355067).
+These results are now being used by [Intercept](https://www.interceptfund.com/).
+
+::::
+
+</details>
+
+<details id="food">
+<summary>
+<span>Food insecurity</span>
+<small>Combining phone and face-to-face surveys in Zimbabwe.</small>
+</summary>
+
+:::: {.research-note}
+
+After submitting my PhD, I spent a few months at the University of Oxford working with my supervisor Seth Flaxman in collaboration with the UN World Food Programme.
+Combining higher accuracy face-to-face surveys and more frequent phone surveys, we estimated food insecurity in each district of Zimbabwe [[@ishida2025realtime]](https://arxiv.org/abs/2505.03517).
+I also worked on [adaptive survey design](https://csss.uw.edu/seminars/active-learning-sampling-design-lsd-new-adaptive-survey-design-paradigm-improve) using active learning and Bayesian optimisation.
+
+::::
+
+</details>
+
+<details id="early-warning">
+<summary>
+<span>Pandemic early warning</span>
+<small>Metagenomic surveillance for emerging biological threats.</small>
+</summary>
+
+:::: {.research-note}
+
+During my PhD, I spent three months as a visiting researcher at the MIT Media Lab working on statistical methods for detecting emerging biological threats from metagenomic sequencing data.
+This was part of the early Nucleic Acid Observatory project, now known as SecureBio Detection.
+
+::: {.resources}
+[SecureBio Detection](https://securebio.org/detection/)
+[<i class="bi bi-github" aria-hidden="true"></i> exp-growth](https://github.com/athowes/exp-growth){aria-label="exp-growth on GitHub"}
+:::
+
+::::
+
+</details>
+
+<details id="hiv">
+<summary>
+<span>HIV epidemiology</span>
+<small>Bayesian small-area estimation of HIV indicators.</small>
+</summary>
+
+:::: {.research-note}
+
+I did my PhD in statistics at Imperial College London as part of the [StatML CDT](https://statml.io/), supervised by [Seth Flaxman](https://sethrf.com/) and [Jeffrey Imai-Eaton](https://www.imperial.ac.uk/people/jeffrey.eaton).
+My focus was on Bayesian spatio-temporal methods for estimating HIV indicators in sub-Saharan Africa.
+
+I helped develop a model to estimate the district-level proportions of adolescent girls and young women in different HIV risk groups [[@howes2023spatio]](https://doi.org/10.1371/journal.pgph.0001731).
+The model has since been extended to everyone aged 15–49 and is used by UNAIDS to inform HIV prevention planning.
+
+I also worked on approximate Bayesian inference for Naomi, a model used to estimate HIV prevalence, incidence and treatment coverage at district level.
+During a visit to the University of Waterloo, Alex Stringer and I used adaptive Gauss–Hermite quadrature to fit Naomi [[@howes2025fast]](https://doi.org/10.1016/j.jtbi.2025.112290).
+
+::: {.resources}
+[Thesis](https://athowes.github.io/thesis/)
+[AGYW retrospective](posts/2023-04-21-risk-group-retrospective/index.qmd)
+[<i class="bi bi-github" aria-hidden="true"></i> multi-agyw](https://github.com/athowes/multi-agyw){aria-label="multi-agyw on GitHub"}
+[<i class="bi bi-github" aria-hidden="true"></i> naomi-aghq](https://github.com/athowes/naomi-aghq){aria-label="naomi-aghq on GitHub"}
+:::
+
+::::
+
+</details>

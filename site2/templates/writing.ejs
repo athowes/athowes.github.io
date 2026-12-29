@@ -1,0 +1,11 @@
+<div class="list entries">
+<% for (const post of items) { %>
+  <a class="entry" href="<%= post.path %>">
+    <span>
+      <span class="entry-title"><%= post.title %></span>
+      <% if (post.description) { %><small><%= post.description %></small><% } %>
+    </span>
+    <span class="when"><%= post.date %></span>
+  </a>
+<% } %>
+</div>
