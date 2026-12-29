@@ -11,7 +11,7 @@ I'm interested in applied [Bayesian statistics and workflow](https://avehtari.gi
 I like modelling complex data sources and collaborating with domain experts to inform practical decisions.
 Developing software and reproducible pipelines is also an important part of my work.
 
-Most recently, at [Active Site](https://activesite.org/), I'm working on the design and analysis of randomised controlled trials.
+At [Active Site](https://activesite.org/), I design and analyse randomised controlled trials.
 :::
 
 <header class="project-heading">
