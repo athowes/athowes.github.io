@@ -42,13 +42,13 @@ I worked on the post-hoc analysis of the trial data, and have been collaborating
 
 :::: {.research-note}
 
-I worked with the CDC’s [Center for Forecasting and Outbreak Analytics](https://www.cdc.gov/forecast-outbreak-analytics/) to extend estimation of the effective reproduction number from states to individual US counties.
+I worked with the CDC’s [Center for Forecasting and Outbreak Analytics](https://www.cdc.gov/forecast-outbreak-analytics/) (CFA) to extend estimation of the effective reproduction number from states to individual US counties.
 To do this, we used hierarchical generalised additive models to share information across counties.
 The CDC now runs this model daily, and publishes [local estimates for COVID-19, influenza and RSV](https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html) weekly.
 
 Before that, I led development of [`epidist`](https://github.com/epinowcast/epidist), an R package for estimating epidemiological delay distributions.
 I used it to maintain an internal database of delay estimates used across CFA.
-The package has also been used at UKHSA and RKI.
+The package has also been used at [UKHSA](https://www.gov.uk/government/organisations/uk-health-security-agency) and [RKI](https://www.rki.de/EN/Home/home_node.html).
 
 ::: {.resources}
 [Behind the model: HGAM](https://www.cdc.gov/cfa-behind-the-model/php/data-research/rt-estimates/index.html)
@@ -68,7 +68,7 @@ The package has also been used at UKHSA and RKI.
 :::: {.research-note}
 
 As part of a project for [Blueprint Biosecurity](https://blueprintbiosecurity.org/), I worked with collaborators at [PETAL](https://whittakerlab.com/) to develop [`helios`](https://github.com/petal-code/helios), an individual-based model of respiratory disease transmission.
-This work was originally motivated by far UVC.
+This work was originally motivated by [far-UVC](https://blueprintbiosecurity.org/resource/blueprint-for-far-uvc/).
 We used the model to investigate the population-level impacts of indoor air quality interventions more broadly [[@howes2026measuring]](https://doi.org/10.64898/2026.06.06.26355067).
 The [Intercept Fund](https://www.interceptfund.com/) has used our estimates in its impact modelling.
 
@@ -84,7 +84,7 @@ The [Intercept Fund](https://www.interceptfund.com/) has used our estimates in i
 
 :::: {.research-note}
 
-After submitting my PhD, I spent a few months at the University of Oxford working with my supervisor Seth Flaxman in collaboration with the UN World Food Programme.
+After submitting my PhD, I spent a few months at the University of Oxford working with my supervisor [Seth Flaxman](https://sethrf.com/) in collaboration with [WFP](https://www.wfp.org/).
 Combining higher accuracy face-to-face surveys and more frequent phone surveys, we estimated food insecurity in each district of Zimbabwe [[@ishida2025realtime]](https://arxiv.org/abs/2505.03517).
 I also worked on [adaptive survey design](https://csss.uw.edu/seminars/active-learning-sampling-design-lsd-new-adaptive-survey-design-paradigm-improve) using active learning and Bayesian optimisation.
 
@@ -100,11 +100,10 @@ I also worked on [adaptive survey design](https://csss.uw.edu/seminars/active-le
 
 :::: {.research-note}
 
-During my PhD, I spent three months as a visiting researcher at the MIT Media Lab working on statistical methods for detecting emerging biological threats from metagenomic sequencing data.
-This was part of the early Nucleic Acid Observatory project, now known as SecureBio Detection.
+During my PhD, I spent three months as a visiting researcher at the [MIT Media Lab](https://www.media.mit.edu/groups/sculpting-evolution/overview/) working on statistical methods for detecting emerging biological threats from metagenomic sequencing data.
+This was part of the early Nucleic Acid Observatory project, now known as [SecureBio Detection](https://securebio.org/detection/).
 
 ::: {.resources}
-[SecureBio Detection](https://securebio.org/detection/)
 [<i class="bi bi-github" aria-hidden="true"></i> exp-growth](https://github.com/athowes/exp-growth){aria-label="exp-growth on GitHub"}
 :::
 
@@ -124,10 +123,10 @@ I did my PhD in statistics at Imperial College London as part of the [StatML CDT
 My focus was on Bayesian spatio-temporal methods for estimating HIV indicators in sub-Saharan Africa.
 
 I helped develop a model to estimate the district-level proportions of adolescent girls and young women in different HIV risk groups [[@howes2023spatio]](https://doi.org/10.1371/journal.pgph.0001731).
-The model has since been extended to everyone aged 15–49 and is used by UNAIDS to inform HIV prevention planning.
+The model has since been extended to everyone aged 15–49 and is used by [UNAIDS](https://www.unaids.org/en) to inform HIV prevention planning.
 
-I also worked on approximate Bayesian inference for Naomi, a model used to estimate HIV prevalence, incidence and treatment coverage at district level.
-During a visit to the University of Waterloo, Alex Stringer and I used adaptive Gauss–Hermite quadrature to fit Naomi [[@howes2025fast]](https://doi.org/10.1016/j.jtbi.2025.112290).
+I also worked on approximate Bayesian inference for [Naomi](https://mrc-ide.github.io/naomi/), a model used to estimate HIV prevalence, incidence and treatment coverage at district level.
+During a visit to the University of Waterloo, [Alex Stringer](https://www.alexstringer.ca/home) and I used adaptive Gauss–Hermite quadrature to fit Naomi [[@howes2025fast]](https://doi.org/10.1016/j.jtbi.2025.112290).
 
 ::: {.resources}
 [Thesis](https://athowes.github.io/thesis/)
