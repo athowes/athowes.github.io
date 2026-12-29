@@ -12,7 +12,8 @@
 **/*.quarto_ipynb
 
 # Local drafts and old Distill output
-/posts/drafts/
+/posts/drafts/*
+!/posts/drafts/_metadata.yml
 /draft/
 /docs/
 /site2/
