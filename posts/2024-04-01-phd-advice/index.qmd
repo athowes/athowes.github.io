@@ -13,7 +13,7 @@ Law of equal and opposite advice, but nonetheless:
 * Care a lot about your supervision team.
   Likely primary determinant of your PhD success.
   As such, worth investing effort into making sure it's a good fit
-* One way to ensure a good fit is to do a previous research project (e.g. masters thesis) with the same supervisors
+* One way to ensure a good fit is to do a previous research project (e.g. a master's thesis) with the same supervisors
   * Alternatively, find previous PhD students of potential supervisors.
     Look at their outcomes.
     Make efforts to contact them and ask them about their experience
@@ -28,7 +28,7 @@ Law of equal and opposite advice, but nonetheless:
 * Consider the skills you would like to have at the end of the PhD and choose projects strategically to allow you to gather those skills
   * Although it's possible to do work that is useful to the field during a PhD, remember that you are the primary product, not your work
   * See ["[Terry Tao was on my committee, and he outlined the whole proof of my dissertation problem before I was even done talking]"](https://twitter.com/AAAzzam/status/1735070386792825334) (not that the world has an unlimited supply of Terry Tao's time, but the point stands that senior people are capable of being substantially more productive than you)
-  * That said, if you do want to say in academia, it's going to be important for you to publish (many) projects
+  * That said, if you do want to stay in academia, it's going to be important for you to publish (many) projects
 * What work are we (you, your supervisors, your collaborators) well placed to be doing?
   Which work do we have a moat (sustainable comparative advantage) to be doing?
   * Think about the expertise that your supervisors have.
@@ -49,7 +49,7 @@ Law of equal and opposite advice, but nonetheless:
   * Start writing things down and putting them into output formats as soon as you reasonably can.
     Writing is clarifying, and it's better to edit the output as things change, than to agonise over results.
     Arguably, it's also good for science that you are somewhat agnostic to the results of your work (see e.g. pre-analysis plan)
-  * Advise I saw due to [Rachael Meager](https://twitter.com/economeager): write the abstract for your paper in a best case scenario.
+  * Advice I saw due to [Rachael Meager](https://twitter.com/economeager): write the abstract for your paper in a best case scenario.
     Show it to people.
     If even then they don't think it sounds like a paper they'd want to read, then you may want to rethink
 
@@ -59,24 +59,24 @@ Law of equal and opposite advice, but nonetheless:
   In some sense, you have to create this scaffolding for yourself
   * The purpose of conferences is to provide checkpoints for you to move work forward and get feedback
 * I have a similar feeling r.e. lab or group meetings: take them for what they are (an opportunity, not a burden)
-  * One benefit of doing PhD is that you should get lots of opportunity to practice presenting material.
+  * One benefit of doing a PhD is that you should get lots of opportunity to practise presenting material.
     I recommend the book ["Trees, maps, and theorems"](https://www.principiae.be/X0100.php)
 * In some sense sadly, looking after one's own is an important part of academia.
   You will see this play out at conferences in terms of who is networking with who, and who is granted particular opportunities
-  * That's not to say that this is necessarily "incorrect" from an market efficiency perspective: it's a very limited information setting
+  * That's not to say that this is necessarily "incorrect" from a market efficiency perspective: it's a very limited information setting
 * In my view, academic conferences are not optimised for people talking to each other and sharing ideas.
   A primary function of conferences is to allow attendees to put an additional line on their CV via a poster, presentation, invited presentation etc.
   * I found this jarring after attending conferences where a full day of 1-1 meetings is the norm, with profiles for each attendee giving their interests, what they would like to get out of the conference, and what they can offer to others
 
 ## Meetings
 
-* I would recommend keeping track of weekly 1-1 (or 1-many) meetings using a shared online document e.g. Google document
+* I would recommend keeping track of weekly 1-1 (or 1-many) meetings using a shared online document e.g. a Google document
 * If possible, you should aim to get unblocked on small things much faster than one week
-  * If your supervisor isn't responsive over shorter time frames, look to bring in someone else into the project who is e.g. a post-doc
+  * If your supervisor isn't responsive over shorter time frames, look to bring someone else into the project who is e.g. a post-doc
 * I found that for getting feedback from busy people an "Amazon"-style meeting structure works well.
   Namely: the first part of the meeting (e.g. 30 minutes, for an hour meeting) is dedicated to reading.
   This ensures that everyone has properly read the work
-  * Another benefit of doing this is that knowing that someone will reading your work on a particular date is motivation to write things down
+  * Another benefit of doing this is that knowing that someone will be reading your work on a particular date is motivation to write things down
 * Academics are usually overworked, with too many commitments.
   As such, you should learn about managing up, which is essentially helping your manager (supervisor) to do their job
   * See ["How to manage up using these delegation tips"](https://saidtwice.substack.com/p/how-to-manage-up-using-these-delegation)

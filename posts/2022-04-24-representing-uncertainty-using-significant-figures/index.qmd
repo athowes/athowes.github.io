@@ -12,10 +12,10 @@ However, I'm sure we are all guilty of foregrounding point estimates when commun
 
 For example, suppose we wish to give a point estimate $\hat \theta$ of some parameter.
 One way to represent uncertainty is the number of significant figures that $\hat \theta$ is displayed to.
-For example, supposing you told me a number was 1000, then I'd have a idea about the precision you're talking about
+For example, supposing you told me a number was 1000, then I'd have an idea about the precision you're talking about.
 That idea would be different to if you had told me that the number was 1100, 1140, 1144 or 1144.3.
 
-If $\hat \theta$ is displayed to $n$ significant figures, then we might suppose that our brains construct pseduo-credible intervals for $\theta$ given by $[L_n, U_n]$ which narrow as $n$ grows larger.
+If $\hat \theta$ is displayed to $n$ significant figures, then we might suppose that our brains construct pseudo-credible intervals for $\theta$ given by $[L_n, U_n]$ which narrow as $n$ grows larger.
 I'd be interested to find out if any psychological research has been done into this landscape.
 For example, how does the credible interval size $U_n - L_n$ vary with $n$?
 To what extent does perception of uncertainty vary by individual, background or culture?

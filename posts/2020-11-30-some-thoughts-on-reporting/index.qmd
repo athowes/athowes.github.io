@@ -39,7 +39,7 @@ The audience may be any combination of policy makers, the public, the media, bus
 The posterior is used indirectly as part of a further study in order to learn about another parameter of interest $\psi$ (which might then be used directly or feed into another study, and so on).
 Assuming the subsequent study about $\psi$ also takes a Bayesian approach, then my posterior $p(\theta \, | \, y)$ can be used as the prior on $\theta$.
 
-Note that, if there are many studies like mine, each of which with some posterior, then they can be aggregated mathematically using ideas from combining expert opinion (e.g. O’Hagan et al. 2006) to a single posterior.
+Note that, if there are many studies like mine, each with some posterior, then they can be aggregated mathematically using ideas from combining expert opinion (e.g. O’Hagan et al. 2006) to a single posterior.
 Perhaps this kind of formality is more likely in the indirect case, but is possible in either.
 
 In order for someone to use my posterior as a prior, it might be helpful for me to provide a (commonly implemented, for example something which is part of [Stan](https://mc-stan.org/)) parametric distribution matching my posterior.
@@ -56,8 +56,8 @@ This March, the @ferguson2020report report estimating the impact of particular n
 In particular, the report gives point estimates for total deaths under various scenarios, calculated according to a simulation model.
 Under the "do nothing" scenario the total deaths are projected to be around 500,000 depending on the particular epidemiological parameters.
 
-My guess is that each entry in the Table 4 of the report is a Monte Carlo average of a number of simulations.
-I couldn’t find the what the distribution of possible outcomes under each scenario under the model looks like.
+My guess is that each entry in Table 4 of the report is a Monte Carlo average of a number of simulations.
+I couldn’t find out what the distribution of possible outcomes under each scenario under the model looks like.
 It’s possible that there is very little variability in the simulation outcomes, in which case the choice to report a single figure seems reasonable.
 
 The 500,000 figure received wide criticism from "lock-down skeptics" who questioned Ferguson’s prior forecasting record.
@@ -65,10 +65,10 @@ For example, here is Matt Ridley^[Note: you can embed tweets in RMarkdown docume
 
 [Post by mattwridley](https://twitter.com/mattwridley/status/1259898818017058818)
 
-Putting aside any possible inaccuracies in the exact figures Ridley quotes, it’s not reasonable to judge a forecast by it’s worst-case scenario or upper confidence interval.
+Putting aside any possible inaccuracies in the exact figures Ridley quotes, it’s not reasonable to judge a forecast by its worst-case scenario or upper confidence interval.
 Are misunderstandings like this a failure of statistical communication, or is there nothing that can be done to prevent those who wish to be misled, or to themselves mislead others, doing so?
 
-Philip Tetlock appears to accept on face-value the premise that Ferguson’s previous predictions are exaggerated:
+Philip Tetlock appears to accept at face value the premise that Ferguson’s previous predictions are exaggerated:
 
 [Post by PTetlock](https://twitter.com/PTetlock/status/1260171266365030400)
 
@@ -78,13 +78,13 @@ On the assumption that Ferguson’s previous claims are strictly speaking not ex
 [Post by nntaleb](https://twitter.com/nntaleb/status/1260537570724904961)
 
 Nassim Taleb does not interpret anyone charitably here.
-He claims that each of Ferguson, Ridley and Tetlock are wrong: Ferguson to have produced point estimates (at all), Ridley to have judged point estimates and Tetlock for "promoting" Ridley’s interpretation.
+He claims that each of Ferguson, Ridley and Tetlock is wrong: Ferguson to have produced point estimates (at all), Ridley to have judged point estimates and Tetlock for "promoting" Ridley’s interpretation.
 In my opinion, suggesting that we should "never" report point estimates for some distributions is in itself an exaggerated claim.
 
 ## Conclusion
 
-The idea that we can somehow detach science from how its interpretation is appealing but possibly misguided.
-I believe aiming to report our inferences objectively is still a worthwhile goal, but we should be aware of the fact that our biases will inevitably seep though.
+The idea that we can somehow detach science from its interpretation is appealing but possibly misguided.
+I believe aiming to report our inferences objectively is still a worthwhile goal, but we should be aware of the fact that our biases will inevitably seep through.
 
 As a final comment, this type of issue [came up](https://clearerthinkingpodcast.com/episode/013) in the context of interpreting climate change models recently on the Clearer Thinking podcast^[I’d also recommend the episode with [Michael Nielsen](https://clearerthinkingpodcast.com/episode/016) about scientific progress and political feedback loops.
 Statistics can be thought of as a branch of meta-science.
