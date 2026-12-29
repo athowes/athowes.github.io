@@ -7,7 +7,7 @@ embed-resources: true
 ::: {.intro}
 I’m a statistician based in London working on public health and biosecurity.
 
-I lead data science at [Active Site](https://activesite.org/).
+I lead data science at [Active Site](https://activesite.org/), a research non-profit.
 We run experiments to evaluate how AI systems affect what people can do in the lab.
 
 Previously, I worked with the [CDC](https://www.cdc.gov/forecast-outbreak-analytics/) on infectious disease surveillance in the US.
