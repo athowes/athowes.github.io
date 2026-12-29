@@ -1,7 +1,8 @@
 # Adam Howes — Quarto site
 
-Work from `site2/`.
-The GitHub Pages workflow still publishes the Distill site in the parent directory.
+The Quarto project lives at the repository root.
+Run the commands below from that directory.
+The Pages workflow uses Quarto 1.10.19.
 
 ## Preview and build
 
@@ -32,7 +33,12 @@ The `.resources` links are optional.
 
 ## Add a post
 
-Create `posts/YYYY-MM-DD-slug/index.qmd` with a header like this.
+Keep private work under `posts/drafts/YYYY-MM-DD-slug/`.
+Git ignores these folders and the directory metadata marks their posts as drafts.
+A draft flag alone does not keep committed source private.
+Keep a separate backup of unpublished work.
+
+Create `index.qmd` in the new folder.
 
 ```yaml
 ---
@@ -48,12 +54,14 @@ For citations, add `bibliography: citations.bib` to the header.
 For executable R chunks, install R, knitr and rmarkdown.
 With `freeze: auto`, explicitly render the post when only its external data or code changes.
 
-Remove `draft: true` and run `quarto render` to include the post in Writing and the RSS feed.
+To publish, move the folder to `posts/YYYY-MM-DD-slug/`, remove `draft: true` and run `quarto render`.
+Review the rendered post, Writing page and feed before committing the source and assets.
 
-## Before switching to Quarto
+## Publishing
 
-- Check the site URL and January role wording.
-- Preserve the old `index.xml` feed URL when switching to `writing.xml`.
-- Decide what to do with the Guide, drafts and two HTML-only retrospectives.
-  The five migrated articles keep their existing URLs.
-  The 2020 article links to the original tweets.
+Pull requests targeting `master` render and check the site.
+Only a push to `master` deploys `_site/` to GitHub Pages.
+Keep generated files out of Git.
+The existing articles keep their original paths.
+The About and Guide URLs redirect to the homepage.
+A post-render script also serves the Writing feed at `index.xml` using the original article IDs for Distill subscribers.
