@@ -7,7 +7,7 @@ project:
 
 website:
   title: Adam Howes
-  site-url: https://athowes.github.io
+  site-url: https://adamhowes.co.uk
   description: Bayesian statistics, public health and AI evaluation.
   search: false
   navbar:
