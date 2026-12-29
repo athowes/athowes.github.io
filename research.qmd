@@ -70,7 +70,7 @@ The package has also been used at UKHSA and RKI.
 As part of a project for [Blueprint Biosecurity](https://blueprintbiosecurity.org/), I worked with collaborators at [PETAL](https://whittakerlab.com/) to develop [`helios`](https://github.com/petal-code/helios), an individual-based model of respiratory disease transmission.
 This work was originally motivated by far UVC.
 We used the model to investigate the population-level impacts of indoor air quality interventions more broadly [[@howes2026measuring]](https://doi.org/10.64898/2026.06.06.26355067).
-The [Intercept Fund](https://www.interceptfund.com/) has used estimates from our paper in its impact modelling of air cleaning technologies.
+The [Intercept Fund](https://www.interceptfund.com/) has used our estimates in its impact modelling.
 
 ::::
 
