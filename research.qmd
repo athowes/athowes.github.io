@@ -131,6 +131,7 @@ During a visit to the University of Waterloo, [Alex Stringer](https://www.alexst
 ::: {.resources}
 [Thesis](https://athowes.github.io/thesis/)
 [AGYW retrospective](posts/2023-04-21-risk-group-retrospective/index.qmd)
+[Sub-national HIV Estimates in Priority Populations (SHIPP)](https://hivtools.unaids.org/shipp/)
 [<i class="bi bi-github" aria-hidden="true"></i> multi-agyw](https://github.com/athowes/multi-agyw){aria-label="multi-agyw on GitHub"}
 [<i class="bi bi-github" aria-hidden="true"></i> naomi-aghq](https://github.com/athowes/naomi-aghq){aria-label="naomi-aghq on GitHub"}
 :::
