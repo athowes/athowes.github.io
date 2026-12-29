@@ -8,10 +8,9 @@ link-citations: false
 
 ::: {.intro}
 I'm interested in applied [Bayesian statistics and workflow](https://avehtari.github.io/Bayesian-Workflow/).
-I like modelling complex data sources and collaborating with domain experts to inform practical decisions.
-Developing software and reproducible pipelines is also an important part of my work.
+I enjoy modelling complex data and collaborating with domain experts to inform decisions.
+For me, this often means developing software and building reproducible pipelines.
 
-At [Active Site](https://activesite.org/), I design and analyse randomised controlled trials.
 :::
 
 <header class="project-heading">
