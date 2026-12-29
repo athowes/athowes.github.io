@@ -54,7 +54,7 @@ Here, I discuss the following integration-esque tests:
 1. Simulation-based calibration
 1. Prior predictive checks
 
-(The first four are included in `epidist`, and the later two are not.)
+(The first four are included in `epidist`, and the latter two are not.)
 
 ### The model code you've written is valid
 
@@ -122,7 +122,7 @@ Here, I'd look into extensions of the KS test [@harrison2015validation], maximum
 
 ### Markov chain Monte Carlo convergence
 
-Markov chain Mote Carlo (MCMC) methods like NUTS should only be used if the sampler has converged, by which we mean the Markov chain has reached its stationary distribution.
+Markov chain Monte Carlo (MCMC) methods like NUTS should only be used if the sampler has converged, by which we mean the Markov chain has reached its stationary distribution.
 A range of diagnostics [@roy2020convergence] have been developed to assess convergence.
 There are also diagnostics which are specific to NUTS.
 Here we perform three diagnostic tests:
@@ -163,7 +163,7 @@ This is one example of running into a fundamental trade-off between "quality" (b
 ### Simulation-based calibration
 
 Simulation-based calibration [SBC; @talts2018validating] may be viewed as an extension to the above posterior recovery of simulation parameters.
-SBC work by simulating many data from the prior and performing inference for each.
+SBC works by simulating many datasets from the prior and performing inference for each.
 If the Bayesian inference procedure is working correctly, then each simulation parameter used should be distributed like a draw from the corresponding posterior.
 (For another explanation of this, see [the appendix](https://athowes.github.io/posts/2024-09-15-bayesian-tests/#appendix-another-way-to-understand-sbc) of this blog post!)
 This means that e.g. quantile-based tests of uniformity can be used (see say @sailynoja2022graphical).
@@ -229,8 +229,8 @@ I use the word "living" in reference to "living systematic reviews" (unsurprisin
 
 Finally, I want to note that including these tests in `epidist` has already proved its worth to me.
 In implementing the gamma delay distribution model, testing showed that the simulation parameters were not being recovered and the model did not reach convergence.
-Getting this information this helped me to understand and quickly fix the issue (which was related to `brms` and Stan parameterising the gamma distribution differently!).
-`epidist` is yet to be released, but when we do hopefully have users, I will feel more confident recommending use of particular models knowing that at least some of these "necessary by not sufficient" conditions discussed above are met.
+Getting this information helped me to understand and quickly fix the issue (which was related to `brms` and Stan parameterising the gamma distribution differently!).
+`epidist` is yet to be released, but when we do hopefully have users, I will feel more confident recommending use of particular models knowing that at least some of these "necessary but not sufficient" conditions discussed above are met.
 
 #### Acknowledgements
 
