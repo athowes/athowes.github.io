@@ -46,8 +46,9 @@ I worked with the CDC’s [Center for Forecasting and Outbreak Analytics](https:
 To do this, we used hierarchical generalised additive models to share information across counties.
 The CDC now runs this model daily, and publishes [local estimates for COVID-19, influenza and RSV](https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html) weekly.
 
-Before that, I led development of [`epidist`](https://github.com/epinowcast/epidist), an R package for estimating epidemiological delay distributions.
-It’s been used at the CDC, UKHSA and RKI.
+Before that, I led development of [`epidist`](https://github.com/epinowcast/epidist?utm_source=chatgpt.com), an R package for estimating epidemiological delay distributions.
+I used it to maintain an internal database of delay estimates used across CFA.
+The package has also been used at UKHSA and RKI.
 
 ::: {.resources}
 [Behind the model: HGAM](https://www.cdc.gov/cfa-behind-the-model/php/data-research/rt-estimates/index.html)
