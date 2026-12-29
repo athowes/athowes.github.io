@@ -21,7 +21,7 @@ At [Active Site](https://activesite.org/), I design and analyse randomised contr
 
 <details id="ai">
 <summary>
-<span>AI capability evaluation</span>
+<span>AI evaluation</span>
 <small>Randomised trials of LLM assistance for biological tasks.</small>
 </summary>
 
