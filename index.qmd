@@ -7,10 +7,10 @@ embed-resources: true
 ::: {.intro}
 I’m a statistician based in London working on public health and biosecurity.
 
-I lead data science at [Active Site](https://activesite.org/).
-We run experiments to understand how AI systems affect what people can do in the lab.
+I lead data science at [Active Site](https://activesite.org/), a research non-profit.
+We run experiments to evaluate how AI systems affect what people can do in the lab.
 
-Previously, I worked with the [CDC](https://www.cdc.gov/forecast-outbreak-analytics/) on infectious disease surveillance in the US.
+Previously, I worked with the [CDC](https://www.cdc.gov/forecast-outbreak-analytics/) on infectious disease surveillance.
 I did my [PhD](https://athowes.github.io/thesis/) at Imperial College London, developing statistical methods to inform HIV prevention and treatment in sub-Saharan Africa.
 
 Some of my code is on [GitHub](https://github.com/athowes).
