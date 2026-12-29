@@ -1,0 +1,30 @@
+project:
+  type: website
+  post-render: scripts/legacy-feed.sh
+  render:
+    - "*.qmd"
+    - "posts/**/index.qmd"
+
+website:
+  title: Adam Howes
+  site-url: https://adamhowes.co.uk
+  description: Bayesian statistics, public health and AI evaluation.
+  search: false
+  navbar:
+    pinned: true
+    collapse: false
+    right:
+      - text: Research
+        href: research.qmd
+      - writing.qmd
+
+format:
+  html:
+    theme: [default, theme.scss]
+    grid:
+      body-width: 720px
+    anchor-sections: false
+    html-math-method: mathml
+
+execute:
+  freeze: auto

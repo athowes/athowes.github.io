@@ -1,0 +1,12 @@
+---
+title: Writing
+body-classes: writing
+subtitle: '[RSS](writing.xml){aria-label="Writing RSS feed"}'
+listing:
+  contents: posts
+  fields: [title, description, date]
+  sort: "date desc"
+  date-format: MMM YYYY
+  template: templates/writing.ejs
+  feed: true
+---
