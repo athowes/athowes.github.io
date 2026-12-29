@@ -1,6 +1,6 @@
 ---
 pagetitle: Adam Howes
-aliases: [about.html]
+aliases: [about.html, guide.html]
 embed-resources: true
 ---
 
